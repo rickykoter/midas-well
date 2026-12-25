@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+
+# Touch recordings for `midas bench` (run --record)
+*.jsonl
+
+# Local files
+.DS_Store
+.claude/
+.env*
+*.log
