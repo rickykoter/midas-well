@@ -1,11 +1,23 @@
 # Contributing
 
+Midas Well is a one-person project, and pull requests are not open. You can
+still help, or make it your own:
+
+- **Open an issue** for a bug or an idea. Reports about other touch panels are
+  especially useful; [docs/hardware.md](docs/hardware.md) says what to include.
+- **Fork it.** The [MIT licence](LICENSE) lets you change and share it.
+- **Report a security problem** privately, as [SECURITY.md](SECURITY.md) says.
+
+## Working on the code
+
+These notes are for forks as much as for this repository.
+
     swift build
     .build/debug/midas selftest
 
 The Xcode command line tools are enough. The self-test needs no touch screen;
-please add a check to `Commands/SelfTest.swift` for any change to how touches
-are read.
+add a check to `Commands/SelfTest.swift` for any change to how touches are
+read.
 
 | Folder in `Sources/midas` | What is in it |
 |---|---|
